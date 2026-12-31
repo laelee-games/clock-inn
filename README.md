@@ -14,8 +14,10 @@
   <sub>Free, for Windows 10 and 11. New versions arrive by themselves.</sub>
 </p>
 
+https://github.com/user-attachments/assets/190e778c-705c-4f3b-a568-7a2bd512ba5a
+
 <p align="center">
-  <img src="images/busy.gif" alt="A ghost in a pillow fort, karaoke, a magic show, painting, juggling, baking, a claw machine and a campfire" width="640">
+  <img src="images/busy.gif" alt="The pointer clicks one charm after the other, and a corgi visits all five rooms of the inn" width="640">
 </p>
 
 Pick an egg, see who moves in, and clock in together. While you answer your mail, your guest bakes, paints, sings karaoke or builds a pillow fort in the corner of your screen. Say hi whenever you have a minute.
