@@ -14,23 +14,40 @@
   <sub>Free, for Windows 10 and 11. New versions arrive by themselves.</sub>
 </p>
 
-https://github.com/user-attachments/assets/190e778c-705c-4f3b-a568-7a2bd512ba5a
+## Come on in!
 
-<p align="center">
-  <img src="images/busy.gif" alt="The pointer clicks one charm after the other, and a corgi visits all five rooms of the inn" width="640">
-</p>
+<img align="right" src="images/busy.gif" alt="The pointer clicks one charm after the other, and a corgi has a snack, jumps on a trampoline, takes a bath, takes a nap and looks after the flowers" width="512">
 
-Pick an egg, see who moves in, and clock in together. While you answer your mail, your guest bakes, paints, sings karaoke or builds a pillow fort in the corner of your screen. Say hi whenever you have a minute.
+Pick an egg, see who moves in, and clock in together. While you answer your mail, your guest bakes, paints, sings karaoke or builds a pillow fort in the corner of your screen.
+
+Say hi whenever you have a minute. Every charm under the inn leads to another room: a snack in the kitchen, a game, a bubble bath, a nap by the fire, or a little gardening.
 
 There is nothing to lose here. Nobody gets sick, nobody is ever cross with you, and nobody minds if you are in meetings all day.
 
+- **Quiet from the start.** There is no sound until you turn it on.
+- **Never in the way.** Drag it anywhere, change its size, or minimize it: then a tiny helper waits on your taskbar.
+
+<br clear="both">
+
+## All aboard!
+
+Hop on the little train for a ride through the inn. It takes less than two minutes, and the small speaker in the player turns the music on.
+
+https://github.com/user-attachments/assets/190e778c-705c-4f3b-a568-7a2bd512ba5a
+
 ## Who is in the egg?
+
+<img align="left" src="images/growing.gif" alt="A little train drives through two tunnels, and the guest on it comes out a bit bigger every time. In the end the whole train is full of shadows" width="480">
 
 There are 48 families to hatch, and they grow up day by day.
 
-<p align="center"><img src="images/growing.gif" alt="A little train drives through two tunnels, and the guest on it comes out a bit bigger every time" width="640"></p>
+**Day 1:** a few minutes after you pick an egg, somebody tiny hops out.<br>
+**Day 3:** a good bit bigger already!<br>
+**Day 5:** all grown up. Now you find out who they turned into.
 
-100 grown-ups are waiting to be discovered. Which one you get is a surprise.
+100 grown-ups are waiting to be discovered, and which one you get is a surprise.
+
+<br clear="both"><br>
 
 <p align="center"><img src="images/guests.png" alt="Ten small guests, and seven grown-ups that are only shadows so far. A sign says 100 grown-ups to meet" width="768"></p>
 
@@ -42,15 +59,33 @@ A small blue bird brings parcels all day long, a snail rolls by with a tiny cart
 
 ## A garden for every season
 
-Every day brings a new season, so a whole year goes by in four days. Trees change their leaves, the flower bed is in full bloom after a few hours, and in winter the pond freezes over. Your guest swims in summer, jumps into the leaves in fall, goes skating in winter, and has an umbrella ready when it rains.
+<img align="right" src="images/garden.gif" alt="A little train rolls past gardens in summer, fall and winter. In the snow, knitted hats pop onto the two guests on it" width="428">
 
-<p align="center"><img src="images/garden.gif" alt="A little train rolls past gardens in summer, fall and winter" width="640"></p>
+Every day brings a new season, so a whole year goes by in four days.
+
+- **Spring** puts blossoms on the trees.
+- **Summer** is for swimming.
+- **Fall** is for jumping into the leaves.
+- **Winter** freezes the pond, so everybody goes skating.
+
+The flower bed is in full bloom after a few hours, and when it rains, your guest has an umbrella ready.
+
+<br clear="both">
 
 ## Little helpers for your day
 
-There is a timer, notes, a calculator, reminders, a picture resizer, a PDF shrinker, QR codes, a world clock, cozy background sounds and a wheel that picks your lunch. And now and then somebody asks if you would like a sip of water or a good stretch, only as often as you like.
+<img align="left" src="images/helpers.gif" alt="A tiny inn next to a spreadsheet: a timer cube, a note list, and a PDF that gets smaller in the washing machine" width="428">
 
-<p align="center"><img src="images/helpers.gif" alt="A tiny inn next to a spreadsheet: a timer cube, a note list, and a PDF that gets smaller in the washing machine" width="640"></p>
+The inn even helps you work.
+
+**For your time:** a timer, a focus cube, reminders and a world clock.<br>
+**For your files:** a PDF shrinker, a picture resizer and QR codes.<br>
+**For your head:** notes and a calculator.<br>
+**For a cozy day:** background sounds, and a wheel that picks your lunch.
+
+And now and then somebody asks if you would like a sip of water or a good stretch, only as often as you like.
+
+<br clear="both">
 
 ## Sweet dreams
 
@@ -68,9 +103,7 @@ The first start brings the newest version along. After that, the inn looks for n
 
 ## Good to know
 
-- **Quiet from the start.** There is no sound until you turn it on.
 - **Everything stays on your computer.** No account, no ads, no tracking. The inn only goes online to look for a new version on this page.
-- **It stays out of the way.** Drag it anywhere, change its size, or minimize it: then a tiny helper waits on your taskbar.
 - **Your guest is safe.** The inn saves by itself and keeps two weeks of copies.
 - **It works in the evening, too.** Everything simply comes a little faster then.
 
