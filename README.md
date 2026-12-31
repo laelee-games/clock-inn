@@ -33,7 +33,7 @@ There is nothing to lose here. Nobody gets sick, nobody is ever cross with you, 
 
 Hop on the little train for a ride through the inn. It takes less than two minutes, and the small speaker in the player turns the music on.
 
-https://github.com/user-attachments/assets/190e778c-705c-4f3b-a568-7a2bd512ba5a
+https://github.com/user-attachments/assets/0b14a77a-c9bc-4bc5-8cdb-32ee0527b0e2
 
 ## Who is in the egg?
 
