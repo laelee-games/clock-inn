@@ -128,6 +128,6 @@ The first start brings the newest version along. After that, the inn looks for n
 
 ## Thank you
 
-Made with a lot of love by laelee-games.
+Made with a lot of love by Laelee.
 
 The background sounds are free recordings by ali@k, florianreichelt, ezwa, cagancelik, stephan, kvgarlic, allh and yetcop (CC0 or public domain). The letters are based on Tiny5 and Jersey 10 (SIL Open Font License).
