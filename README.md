@@ -16,7 +16,9 @@
 
 ## Come on in!
 
-<img align="right" src="images/busy.gif" alt="The pointer clicks one charm after the other, and a corgi has a snack, jumps on a trampoline, takes a bath, takes a nap and looks after the flowers" width="512">
+<table>
+<tr>
+<td>
 
 Pick an egg, see who moves in, and clock in together. While you answer your mail, your guest bakes, paints, sings karaoke or builds a pillow fort in the corner of your screen.
 
@@ -24,10 +26,10 @@ Say hi whenever you have a minute. Every charm under the inn leads to another ro
 
 There is nothing to lose here. Nobody gets sick, nobody is ever cross with you, and nobody minds if you are in meetings all day.
 
-- **Quiet from the start.** There is no sound until you turn it on.
-- **Never in the way.** Drag it anywhere, change its size, or minimize it: then a tiny helper waits on your taskbar.
-
-<br clear="both">
+</td>
+<td width="539"><img src="images/busy.gif" alt="The pointer clicks one charm after the other, and a corgi has a snack, jumps on a trampoline, takes a bath, takes a nap and looks after the flowers" width="512"></td>
+</tr>
+</table>
 
 ## All aboard!
 
@@ -37,7 +39,10 @@ https://github.com/user-attachments/assets/0b14a77a-c9bc-4bc5-8cdb-32ee0527b0e2
 
 ## Who is in the egg?
 
-<img align="left" src="images/growing.gif" alt="A little train drives through two tunnels, and the guest on it comes out a bit bigger every time. In the end the whole train is full of shadows" width="480">
+<table>
+<tr>
+<td width="507"><img src="images/growing.gif" alt="A little train drives through two tunnels, and the guest on it comes out a bit bigger every time. In the end the whole train is full of shadows" width="480"></td>
+<td>
 
 There are 48 families to hatch, and they grow up day by day.
 
@@ -47,7 +52,9 @@ There are 48 families to hatch, and they grow up day by day.
 
 100 grown-ups are waiting to be discovered, and which one you get is a surprise.
 
-<br clear="both"><br>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="images/guests.png" alt="Ten small guests, and seven grown-ups that are only shadows so far. A sign says 100 grown-ups to meet" width="768"></p>
 
@@ -59,22 +66,30 @@ A small blue bird brings parcels all day long, a snail rolls by with a tiny cart
 
 ## A garden for every season
 
-<img align="right" src="images/garden.gif" alt="A little train rolls past gardens in summer, fall and winter. In the snow, knitted hats pop onto the two guests on it" width="428">
+<table>
+<tr>
+<td>
 
 Every day brings a new season, so a whole year goes by in four days.
 
-- **Spring** puts blossoms on the trees.
-- **Summer** is for swimming.
-- **Fall** is for jumping into the leaves.
-- **Winter** freezes the pond, so everybody goes skating.
+**Spring** puts blossoms on the trees.<br>
+**Summer** is for swimming.<br>
+**Fall** is for jumping into the leaves.<br>
+**Winter** freezes the pond, so everybody goes skating.
 
 The flower bed is in full bloom after a few hours, and when it rains, your guest has an umbrella ready.
 
-<br clear="both">
+</td>
+<td width="455"><img src="images/garden.gif" alt="A little train rolls past gardens in summer, fall and winter. In the snow, knitted hats pop onto the two guests on it" width="428"></td>
+</tr>
+</table>
 
 ## Little helpers for your day
 
-<img align="left" src="images/helpers.gif" alt="A tiny inn next to a spreadsheet: a timer cube, a note list, and a PDF that gets smaller in the washing machine" width="428">
+<table>
+<tr>
+<td width="455"><img src="images/helpers.gif" alt="A tiny inn next to a spreadsheet: a timer cube, a note list, and a PDF that gets smaller in the washing machine" width="428"></td>
+<td>
 
 The inn even helps you work.
 
@@ -85,7 +100,9 @@ The inn even helps you work.
 
 And now and then somebody asks if you would like a sip of water or a good stretch, only as often as you like.
 
-<br clear="both">
+</td>
+</tr>
+</table>
 
 ## Sweet dreams
 
@@ -103,6 +120,8 @@ The first start brings the newest version along. After that, the inn looks for n
 
 ## Good to know
 
+- **Quiet from the start.** There is no sound until you turn it on.
+- **Never in the way.** Drag it anywhere, change its size, or minimize it: then a tiny helper waits on your taskbar.
 - **Everything stays on your computer.** No account, no ads, no tracking. The inn only goes online to look for a new version on this page.
 - **Your guest is safe.** The inn saves by itself and keeps two weeks of copies.
 - **It works in the evening, too.** Everything simply comes a little faster then.
