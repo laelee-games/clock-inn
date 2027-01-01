@@ -60,9 +60,22 @@ There are 48 families to hatch, and they grow up day by day.
 
 ## Make it yours
 
-A small blue bird brings parcels all day long, a snail rolls by with a tiny cart, and the claw machine has a gift in it every day. There are almost a thousand things for five rooms: furniture, wallpapers, rugs, plants and toys. The inn itself has 22 different looks, too.
+A small blue bird brings parcels all day long, a snail rolls by with a tiny cart, and the claw machine holds three gifts every day. There are more than 1,200 things for five rooms: furniture, wallpapers, rugs, plants and toys. The inn itself has 22 different looks, too.
 
-<p align="center"><img src="images/rooms.png" alt="Six inns: a kitchen with a cow fridge, a bathroom with a whale tub, a bedroom full of clouds, a playroom full of flowers, a calm wooden bedroom and a playroom in space" width="768"></p>
+<p align="center"><img src="images/rooms.png" alt="Six inns: a farm kitchen with a cow fridge, a playroom full of stars, a calm wooden bedroom with plants, a golden kitchen with a bear fridge, a bathroom full of flowers and a frosted bedroom" width="768"></p>
+
+<table>
+<tr>
+<td width="455"><img src="images/plushies.gif" alt="A pink axolotl fetches a koala plushie from a shelf that looks like a castle, gives it a long hug and puts it back" width="428"></td>
+<td>
+
+**Every color:** whatever you find comes in all of its colors. Pick the one you like.<br>
+**Rare looks:** some things are golden, starry, frosted or full of flowers, some shine like a rainbow, and some glow in the dark.<br>
+**Plushies:** everybody you have met is a plushie, too. They live on cute little shelves, and now and then one of them gets a big hug.
+
+</td>
+</tr>
+</table>
 
 ## A garden for every season
 
