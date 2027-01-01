@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.gif" alt="The Clock Inn: a small house with a blue roof, a garden with a pink tree and a duck pond, and eight guests on the lawn" width="100%">
+  <img src="images/banner.gif" alt="The Clock Inn in the evening: a small house with a blue roof and warm windows, a garden full of little lights, and eight guests on the lawn" width="100%">
 </p>
 
 <h2 align="center">Clock in to Clock Inn</h2>
@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/7766a54d-d6c8-4762-b2e3-8ea02acb3690
 
 <table>
 <tr>
-<td width="507"><img src="images/growing.gif" alt="A little train drives through two tunnels, and the guest on it comes out a bit bigger every time. In the end the whole train is full of shadows" width="480"></td>
+<td width="507"><img src="images/growing.gif" alt="A little train drives through two tunnels while the sun goes down, and the guest on it comes out a bit bigger every time. In the end the whole train is full of shadows" width="480"></td>
 <td>
 
 There are 48 families to hatch, and they grow up day by day.
@@ -60,7 +60,7 @@ There are 48 families to hatch, and they grow up day by day.
 
 ## Make it yours
 
-A small blue bird brings parcels all day long, a snail rolls by with a tiny cart, and the claw machine holds three gifts every day. There are more than 1,200 things for five rooms: furniture, wallpapers, rugs, plants and toys. The inn itself has 22 different looks, too.
+A small blue bird brings parcels all day long, a snail rolls by with a tiny cart, and the claw machine holds three gifts every day. There are more than 1,300 things for five rooms: furniture, wallpapers, rugs, plants and toys. The inn itself has 22 different looks, too.
 
 <p align="center"><img src="images/rooms.png" alt="Six inns: a farm kitchen with a cow fridge, a playroom full of stars, a calm wooden bedroom with plants, a golden kitchen with a bear fridge, a bathroom full of flowers and a frosted bedroom" width="768"></p>
 
@@ -71,7 +71,7 @@ A small blue bird brings parcels all day long, a snail rolls by with a tiny cart
 
 **Every color:** whatever you find comes in all of its colors. Pick the one you like.<br>
 **Rare looks:** some things are golden, starry, frosted or full of flowers, some shine like a rainbow, and some glow in the dark.<br>
-**Plushies:** everybody you have met is a plushie, too. They live on cute little shelves, and now and then one of them gets a big hug.
+**Plushies:** everybody who grows up with you becomes a plushie, too. They live on cute little shelves. Click one, and it gets a big hug.
 
 </td>
 </tr>
@@ -90,7 +90,7 @@ Every day brings a new season, so a whole year goes by in four days.
 **Fall** is for jumping into the leaves.<br>
 **Winter** freezes the pond, so everybody goes skating.
 
-The flower bed is in full bloom after a few hours, and when it rains, your guest has an umbrella ready.
+The flower bed is in full bloom after a few hours, and when it rains, your guest has an umbrella ready. Hang lanterns or a tiny donut swing in the tree, and let little lights glow between the flowers.
 
 </td>
 <td width="455"><img src="images/garden.gif" alt="A little train rolls past gardens in summer, fall and winter. In the snow, knitted hats pop onto the two guests on it" width="428"></td>
