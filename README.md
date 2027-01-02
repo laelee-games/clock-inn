@@ -60,9 +60,11 @@ There are 48 families to hatch, and they grow up day by day.
 
 ## Make it yours
 
-A small blue bird brings parcels all day long, a snail rolls by with a tiny cart, and the claw machine holds three gifts every day. There are more than 1,300 things for five rooms: furniture, wallpapers, rugs, plants and toys. The inn itself has 22 different looks, too.
+Hearts in pink or mint, or a cozy little cottage? Pick a set, and every room is ready for your first guest. Then a small blue bird brings parcels all day long, a snail rolls by with a tiny cart, old friends stop by with a present, and the claw machine holds three gifts every day.
 
-<p align="center"><img src="images/rooms.png" alt="Six inns: a farm kitchen with a cow fridge, a playroom full of stars, a calm wooden bedroom with plants, a golden kitchen with a bear fridge, a bathroom full of flowers and a frosted bedroom" width="768"></p>
+There are more than 1,400 things for five rooms: furniture, wallpapers, lamps, rugs, plants and toys. The inn itself has 22 different looks, too.
+
+<p align="center"><img src="images/rooms.png" alt="Six inns: a cottage kitchen in the evening with a mouse in a cheese fridge, a playroom full of stars, a calm wooden bedroom with plants, a golden kitchen with a bear fridge, a bathroom full of flowers and a frosted bedroom" width="768"></p>
 
 <table>
 <tr>
@@ -119,7 +121,7 @@ And now and then somebody asks if you would like a sip of water or a good stretc
 
 ## Sweet dreams
 
-Clock out, watch the lights go off, and take a peek at what they are dreaming about.
+In the evening the lights go down by themselves, and every lamp and every night light begins to glow. Clock out, tuck your guest in, and take a peek at what they are dreaming about.
 
 <p align="center"><img src="images/night.gif" alt="Clocking out: the sun goes down, the lights go off, and a dream about sheep begins" width="768"></p>
 
